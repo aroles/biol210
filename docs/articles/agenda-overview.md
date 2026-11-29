@@ -20,20 +20,3 @@
 | \- | Nov 26-28 | Thanksgiving Break |
 | [Week 13](https://aroles.github.io/biol210/articles/agenda-week13.md) | Nov 23-Dec 04 | Biodiversity patterns, Nutrient cycling |
 | [Week 14](https://aroles.github.io/biol210/articles/agenda-week14.md) | Dec 07-09 | Behavior, Learning, Genetics of behavior |
-
-## Groups for first month
-
-For the first month, these will be your assigned groups. **You should
-sit in a cluster with these folks each day that class meets.** Note:
-This year’s first team theme is creatures of the intertidal zone.
-
-- **Anemones:**
-- **Barnacles:**
-- **Chitons:**
-- **Hermit crabs:**
-- **Limpets:**
-- **Mussels:**
-- **Periwinkles:**
-- **Sea lettuces:**
-- **Sea stars:**
-- **Sea urchins:**
