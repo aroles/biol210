@@ -1,13 +1,16 @@
 ---
 title: "BIOL 210 Problem Set 12"
 date: "Week 13, due Dec 6"
-output: 
+output:
   html_document:
-    toc: TRUE
+    toc: true
     toc_depth: 3
   pdf_document:
-    toc: TRUE
+    toc: true
     toc_depth: 3
+  word_document:
+    toc: true
+    toc_depth: '3'
 pkgdown:
   as_is: true
 ---

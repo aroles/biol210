@@ -29,6 +29,6 @@ assignment. Problem Sets are due on Sundays.
 - [PS 10 - due Nov 8](https://aroles.github.io/biol210/articles/ps10.md)
 - [PS 11 - due Nov
   22](https://aroles.github.io/biol210/articles/ps11.md)
-- [PS 12 - due Nov
-  29](https://aroles.github.io/biol210/articles/ps12.md)
-- [PS 13 - due Dec 9](https://aroles.github.io/biol210/articles/ps13.md)
+- [PS 12 - due Dec 6](https://aroles.github.io/biol210/articles/ps12.md)
+- [PS 13 (optional) - due Dec
+  11](https://aroles.github.io/biol210/articles/ps13.md)

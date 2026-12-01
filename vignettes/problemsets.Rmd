@@ -36,5 +36,5 @@ Use the link at the top of this page to turn in your completed assignment. Probl
 * [PS 10 - due Nov 8](ps10.html)
 <!-- 2026: Took old PS 11 and combine with PS12 (new PS11) -->
 * [PS 11 - due Nov 22](ps11.html)
-* [PS 12 - due Nov 29](ps12.html)
-* [PS 13 - due Dec 9](ps13.html)
+* [PS 12 - due Dec 6](ps12.html)
+* [PS 13 (optional) - due Dec 11](ps13.html)
